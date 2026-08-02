@@ -1,4 +1,18 @@
-# Geo Prospector Established Edition
+# Geo Prospector Established Edition
+
+<!-- GEO_LATEST_RELEASE_START -->
+## Latest Release — Geo Prospector 6.8.1.1
+
+- **Version:** 6.8.1.1
+- **Published:** 2 August 2026
+- **Platform:** Windows 10/11 64-bit
+- **Installer:** [GeoProspectorSetup.exe](https://github.com/visi-digital-internasional/geo-prospector-update/releases/download/v6.8.1.1/GeoProspectorSetup.exe)
+- **Size:** 273815270 bytes
+- **SHA-256:** B73F5CEDC83C9FB14C53C72333191F8D5012C40E8988397ABB8FE7D7949D6B03
+- **Release notes:** [v6.8.1.1](docs/releases/v6.8.1.1.md)
+
+The automatic updater reads [version.json](version.json).
+<!-- GEO_LATEST_RELEASE_END -->
 
 Geo Prospector is a Windows desktop application for discovering, collecting, and exporting business prospect data by category and location.
 
@@ -22,7 +36,7 @@ Geo Prospector is a Windows desktop application for discovering, collecting, and
 
 ## What Is New in 6.7.25.1
 
-- Structured Country → Province/State → City targeting.
+- Structured Country â†’ Province/State â†’ City targeting.
 - Plan-based limits: Free 50, Starter 500, Business 1,000, and Enterprise 5,000.
 - Controlled related-category matching for improved Google Maps relevance.
 - Nonfatal handling when no valid matching businesses are available.
